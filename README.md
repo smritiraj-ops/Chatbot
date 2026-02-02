@@ -2,7 +2,6 @@
 
 Buddy is a warm, friendly, and supportive AI chatbot built with modern web technologies. It's designed to be more than just an assistant—it's a trusted companion that helps you solve problems, learn new topics, or simply have a great conversation.
 
-![Buddy Chatbot Interface](public/placeholder.svg)
 
 ## ✨ Features
 
