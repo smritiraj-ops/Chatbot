@@ -1,73 +1,94 @@
-# Welcome to your Lovable project
+# Buddy - Your AI Companion
 
-## Project info
+Buddy is a warm, friendly, and supportive AI chatbot built with modern web technologies. It's designed to be more than just an assistant—it's a trusted companion that helps you solve problems, learn new topics, or simply have a great conversation.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+![Buddy Chatbot Interface](public/placeholder.svg)
 
-## How can I edit this code?
+## ✨ Features
 
-There are several ways of editing your application.
+- **Warm Personality**: Buddy is designed to be approachable, encouraging, and non-judgmental.
+- **Real-time Chat**: Experience fluid, streaming responses for a natural conversation feel.
+- **Context-Aware Suggestions**: Get helpful follow-up questions based on the conversation topic.
+- **Markdown Support**: Beautifully rendered responses including code snippets, lists, and headers.
+- **Responsive Design**: Fully optimized for both desktop and mobile devices.
+- **Interactive UI**: Smooth animations and transitions powered by Framer Motion.
+- **Dark/Light Mode**: Respects your system preferences for a comfortable viewing experience.
 
-**Use Lovable**
+## 🚀 Tech Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- **Frontend**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Components**: [shadcn/ui](https://ui.shadcn.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Backend**: [Supabase](https://supabase.com/) (Edge Functions)
+- **AI Model**: [Gemini 1.5 Flash](https://deepmind.google/technologies/gemini/) (via Lovable AI Gateway)
+- **Testing**: [Vitest](https://vitest.dev/)
 
-Changes made via Lovable will be committed automatically to this repo.
+## 🛠️ Getting Started
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- [npm](https://www.npmjs.com/) or [bun](https://bun.sh/)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Installation
 
-Follow these steps:
+1. Clone the repository:
+   ```bash
+   git clone <your-repo-url>
+   cd Chatbot
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   bun install
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. Set up environment variables:
+   Create a `.env` file in the root and add your Supabase credentials:
+   ```env
+   VITE_SUPABASE_URL=your_supabase_url
+   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+   ```
 
-# Step 3: Install the necessary dependencies.
-npm i
+4. Start the development server:
+   ```bash
+   npm run dev
+   # or
+   bun dev
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+## 📁 Project Structure
+
+```text
+src/
+├── components/       # UI and Chat-specific components
+│   ├── chat/         # Chat message, input, and header components
+│   └── ui/           # Reusable shadcn/ui components
+├── hooks/            # Custom React hooks (useChat, useTheme, etc.)
+├── integrations/     # External service integrations (Supabase)
+├── lib/              # Utility functions and shared logic
+├── pages/            # Top-level page components (Index, NotFound)
+└── test/             # Unit and integration tests
+supabase/
+└── functions/        # Supabase Edge Functions (AI integration)
 ```
 
-**Edit a file directly in GitHub**
+## 🤖 AI Integration
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The chatbot logic resides in a Supabase Edge Function located at `supabase/functions/chat/index.ts`. It uses a carefully crafted system prompt to ensure Buddy maintains its friendly and supportive personality while interacting with the Gemini 1.5 Flash model.
 
-**Use GitHub Codespaces**
+## 🧪 Testing
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Run the test suite using Vitest:
 
-## What technologies are used for this project?
+```bash
+npm run test
+```
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Built with ❤️ using React and Supabase.
